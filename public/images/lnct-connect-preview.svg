@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="lcBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05130d" />
+      <stop offset="100%" stop-color="#0a2419" />
+    </linearGradient>
+    <radialGradient id="lcGlow" cx="72%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="500" rx="24" fill="url(#lcBg)" />
+  <rect width="800" height="500" rx="24" fill="url(#lcGlow)" />
+
+  <!-- Desktop PWA window -->
+  <rect x="44" y="42" width="540" height="416" rx="18" fill="#091a13" stroke="#34d399" stroke-opacity="0.28" stroke-width="1.5" />
+  <!-- Top bar -->
+  <rect x="44" y="42" width="540" height="46" rx="18" fill="#0d261c" />
+  <rect x="44" y="72" width="540" height="16" fill="#0d261c" />
+  <circle cx="72" cy="65" r="5.5" fill="#34d399" fill-opacity="0.7" />
+  <circle cx="90" cy="65" r="5.5" fill="#6ee7b7" fill-opacity="0.45" />
+  <circle cx="108" cy="65" r="5.5" fill="#a7f3d0" fill-opacity="0.3" />
+  <rect x="150" y="54" width="190" height="22" rx="11" fill="#06120d" stroke="#10b981" stroke-opacity="0.25" />
+  <text x="245" y="69" text-anchor="middle" fill="#6ee7b7" font-family="monospace" font-size="11">lnct-connect.pwa</text>
+
+  <!-- Sidebar nav -->
+  <rect x="62" y="106" width="136" height="332" rx="12" fill="#07150f" stroke="#10b981" stroke-opacity="0.16" />
+  <text x="80" y="134" fill="#ecfdf5" font-family="sans-serif" font-size="14" font-weight="700">LNCT Connect</text>
+  <rect x="76" y="154" width="108" height="28" rx="8" fill="#10b981" fill-opacity="0.2" stroke="#34d399" stroke-opacity="0.4" />
+  <text x="90" y="172" fill="#a7f3d0" font-family="sans-serif" font-size="11.5" font-weight="600">Campus Feed</text>
+  <rect x="76" y="192" width="108" height="28" rx="8" fill="#0b1f16" />
+  <text x="90" y="210" fill="#9ca3af" font-family="sans-serif" font-size="11.5">Student Chat</text>
+  <rect x="76" y="230" width="108" height="28" rx="8" fill="#0b1f16" />
+  <text x="90" y="248" fill="#9ca3af" font-family="sans-serif" font-size="11.5">Meetups</text>
+  <rect x="76" y="268" width="108" height="28" rx="8" fill="#0b1f16" />
+  <text x="90" y="286" fill="#9ca3af" font-family="sans-serif" font-size="11.5">Clubs &amp; Events</text>
+
+  <!-- Main Campus Cards -->
+  <rect x="214" y="106" width="350" height="106" rx="14" fill="#0c2219" stroke="#34d399" stroke-opacity="0.22" />
+  <circle cx="242" cy="134" r="14" fill="#10b981" fill-opacity="0.28" stroke="#6ee7b7" />
+  <text x="266" y="132" fill="#ecfdf5" font-family="sans-serif" font-size="13" font-weight="700">Weekend Dev Meetup • Campus</text>
+  <text x="266" y="150" fill="#6ee7b7" font-family="monospace" font-size="10.5">Community Event • Open Discussion</text>
+  <rect x="230" y="168" width="96" height="26" rx="13" fill="#10b981" />
+  <text x="278" y="185" text-anchor="middle" fill="#04120c" font-family="sans-serif" font-size="11" font-weight="700">Join Meetup</text>
+  <rect x="336" y="168" width="110" height="26" rx="13" fill="#07160f" stroke="#34d399" stroke-opacity="0.35" />
+  <text x="391" y="185" text-anchor="middle" fill="#a7f3d0" font-family="sans-serif" font-size="11">Open Thread</text>
+
+  <!-- Chat stream card -->
+  <rect x="214" y="226" width="350" height="212" rx="14" fill="#0c2219" stroke="#34d399" stroke-opacity="0.22" />
+  <text x="232" y="254" fill="#ecfdf5" font-family="sans-serif" font-size="13" font-weight="700">Campus Chat Lounge</text>
+  <rect x="488" y="238" width="58" height="22" rx="11" fill="#10b981" fill-opacity="0.18" />
+  <text x="517" y="253" text-anchor="middle" fill="#6ee7b7" font-family="monospace" font-size="10">LIVE</text>
+
+  <rect x="232" y="274" width="236" height="40" rx="12" fill="#07150f" stroke="#34d399" stroke-opacity="0.18" />
+  <text x="246" y="298" fill="#d1fae5" font-family="sans-serif" font-size="11.5">Anyone collaborating on web apps today?</text>
+
+  <rect x="298" y="326" width="248" height="40" rx="12" fill="#10b981" fill-opacity="0.2" stroke="#34d399" stroke-opacity="0.35" />
+  <text x="314" y="350" fill="#ecfdf5" font-family="sans-serif" font-size="11.5">Yes! Meetup at the CS block at 4 PM.</text>
+
+  <rect x="232" y="382" width="314" height="36" rx="18" fill="#06120d" stroke="#10b981" stroke-opacity="0.28" />
+  <text x="250" y="404" fill="#6ee7b7" fill-opacity="0.65" font-family="sans-serif" font-size="11">Message campus community...</text>
+
+  <!-- Mobile PWA Card overlay -->
+  <rect x="556" y="96" width="204" height="362" rx="28" fill="#071710" stroke="#6ee7b7" stroke-opacity="0.45" stroke-width="2" />
+  <rect x="628" y="110" width="60" height="6" rx="3" fill="#34d399" fill-opacity="0.35" />
+  <text x="580" y="150" fill="#ecfdf5" font-family="sans-serif" font-size="14" font-weight="700">PWA Mobile</text>
+  <text x="580" y="168" fill="#6ee7b7" font-family="monospace" font-size="10">Emerald Fresh UI</text>
+
+  <rect x="576" y="186" width="164" height="72" rx="14" fill="#0d261c" stroke="#10b981" stroke-opacity="0.3" />
+  <text x="590" y="210" fill="#a7f3d0" font-family="sans-serif" font-size="12" font-weight="700">Student Hub</text>
+  <text x="590" y="230" fill="#d1fae5" fill-opacity="0.75" font-family="sans-serif" font-size="10.5">Connect with peers &amp;</text>
+  <text x="590" y="245" fill="#d1fae5" fill-opacity="0.75" font-family="sans-serif" font-size="10.5">organize campus meetups.</text>
+
+  <rect x="576" y="274" width="164" height="62" rx="14" fill="#0d261c" stroke="#10b981" stroke-opacity="0.24" />
+  <circle cx="600" cy="305" r="12" fill="#10b981" fill-opacity="0.25" />
+  <text x="620" y="302" fill="#ecfdf5" font-family="sans-serif" font-size="11.5" font-weight="600">Instant Chat</text>
+  <text x="620" y="318" fill="#6ee7b7" font-family="monospace" font-size="9.5">Real-time threads</text>
+
+  <rect x="576" y="352" width="164" height="82" rx="14" fill="#10b981" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.35" />
+  <text x="590" y="378" fill="#ecfdf5" font-family="sans-serif" font-size="12" font-weight="700">Installable App</text>
+  <rect x="590" y="392" width="136" height="26" rx="13" fill="#10b981" />
+  <text x="658" y="409" text-anchor="middle" fill="#04120c" font-family="sans-serif" font-size="10.5" font-weight="700">Add to Home Screen</text>
+</svg>
